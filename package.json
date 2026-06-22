@@ -43,7 +43,7 @@
 	"devDependencies": {
 		"@astrojs/check": "^0.9.9",
 		"@biomejs/biome": "^2.4.15",
-		"@types/node": "^25.7.0",
+		"@types/node": "^26.0.0",
 		"astro-eslint-parser": "^1.4.0",
 		"eslint": "^10.3.0",
 		"eslint-plugin-astro": "^1.7.0",
